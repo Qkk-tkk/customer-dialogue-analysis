@@ -1,7 +1,17 @@
 # 三创赛客服沟通效果预测
 
-当前为研究展示材料。原始代码与可公开底层数据尚待整理。
+显式沟通策略标签，能否改善对话效果预测？
 
-[在线作品](https://vwap-execution-study-fmq.ingeniousmeringue16.chatgpt.site/customer-dialogue.html)
+[查看在线作品](https://vwap-execution-study-fmq.ingeniousmeringue16.chatgpt.site/customer-dialogue.html)
 
-项目材料按交付版本保留。新增量化和智能体代码使用 AI 辅助开发，实验假设、结果来源及复现范围见项目说明。
+## 做了什么
+
+研究使用 14,082 通企业对话，结合 MacBERT 文本与策略特征，用 Transformer 建模轮次顺序。团队报告中加入策略后 AUC 由 0.7991 升至 0.8179，F1 由 0.8534 升至 0.8638。
+
+## 文件与运行
+
+case-study.pdf 为三页研究案例，含标注流程、消融表和结果解释。
+
+## 结果边界
+
+企业通话在受控环境使用；本仓库提供汇总材料，未公开原始通话或模型训练代码。
